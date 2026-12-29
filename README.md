@@ -4,7 +4,13 @@ Morphe patches for some android apps. These patches are not affiliated with the 
 
 ## How to use
 
-Add this repository URL as a patch source in Morphe Manager, or apply the released `patches-*.mpp` bundle with Morphe Desktop.
+Click the button below, or manually add this repo URL to Morphe Manager: https://github.com/dhananjaipai/morphe-patches
+
+<a href="https://morphe.software/add-source?github=dhananjaipai/morphe-patches">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
+You can also apply the released `patches-*.mpp` bundle with Morphe Desktop.
 
 ## Patches
 
