@@ -17,11 +17,12 @@ You can also apply the released `patches-*.mpp` bundle with Morphe Desktop.
 > **Note:** The PocketPal patch is not needed for Android APKs downloaded from [PocketPal's GitHub](https://github.com/a-ghorbani/pocketpal-ai) releases, which are already ungated. It was added only to learn and test the agentic patch-generation setup.
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.1](https://github.com/dhananjaipai/morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.2](https://github.com/dhananjaipai/morphe-patches/releases/tag/v1.0.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**PocketPal**](PATCHES.md#pocketpal-compocketpalai) | 1 | `1.25.1` | [`com.pocketpalai`](https://play.google.com/store/apps/details?id=com.pocketpalai) |
+| 1 | [**CallReel**](PATCHES.md#callreel-iogithubfluxismcallreel) | 1 | `1.3.5` | [`io.github.fluxism.callreel`](https://play.google.com/store/apps/details?id=io.github.fluxism.callreel) |
+| 2 | [**PocketPal**](PATCHES.md#pocketpal-compocketpalai) | 1 | `1.25.1` | [`com.pocketpalai`](https://play.google.com/store/apps/details?id=com.pocketpalai) |
 <!-- PATCHES_END -->
 
 
