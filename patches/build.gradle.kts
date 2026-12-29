@@ -14,8 +14,8 @@ group = "io.github.dhananjaipai"
 
 patches {
     about {
-        name = "PocketPal Patches"
-        description = "Morphe patches for PocketPal"
+        name = "Custom Patches"
+        description = "Morphe patches for Android apps"
         source = "https://github.com/dhananjaipai/morphe-patches"
         author = "dhananjaipai"
         contact = "https://github.com/dhananjaipai"
