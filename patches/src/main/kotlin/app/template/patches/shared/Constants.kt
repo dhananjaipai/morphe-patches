@@ -16,4 +16,17 @@ object Constants {
             )
         )
     )
+
+    val COMPATIBILITY_CALLREEL = Compatibility(
+        name = "CallReel",
+        packageName = "io.github.fluxism.callreel",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x1E88E5,
+        targets = listOf(
+            AppTarget(
+                version = "1.3.5",
+                minSdk = 30
+            )
+        )
+    )
 }
