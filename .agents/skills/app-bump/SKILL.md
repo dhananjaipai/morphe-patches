@@ -27,7 +27,7 @@ Read `docs/<app>/`. For each patch:
 ## 3. Update code and metadata
 
 - Update only the smallest reliable selector/patch change.
-- Add the new tested version to `Constants.kt` with `AppTarget`.
+- Add the new tested version to `Constants.kt` with `AppTarget`. Set `minSdk` to the APK's declared `minSdkVersion`; Morphe reports a compatibility error if a target omits it when the APK declares one.
 - Keep compatibility scoped to tested versions unless a version-independent parser/fingerprint is proven safe.
 - If a feature is only present in some supported versions, give its patches a filtered compatibility list and a safe `methodOrNull` guard; otherwise use `.method` so drift fails.
 - Update `docs/<app>/README.md` and any area notes: new anchors, changed behavior, new dead ends, and verification matrix row.

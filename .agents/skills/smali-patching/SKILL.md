@@ -19,7 +19,7 @@ apktool d -o tmp/com.example.app-1.2.3/apktool app.apk
 jadx --no-res -d tmp/com.example.app-1.2.3/jadx app.apk
 ```
 
-Record package name, version name, version code, and split/file type before writing anything. Search decompiled sources for the behavior and its gate (`isPremium`, `isPro`, `isUnlocked`, `purchase`, `entitlement`, `billing`, feature checks). Prefer upstream source when available.
+Record package name, version name, version code, and split/file type before writing anything. Search decompiled sources for the behavior and its gate (`isPremium`, `isPro`, `isUnlocked`, `purchase`, `entitlement`, `billing`, feature checks). Prefer upstream source when available, but verify candidates against the compiled DEX: R8 can inline small upstream helpers into callers, so a source method may not exist in the APK. If it was inlined, patch the shared compiled gate that actually controls the behavior.
 
 ## 2. Pick the gate
 
@@ -71,6 +71,8 @@ java -jar tmp/morphe-desktop.jar patch \
   -p patches/build/libs/patches-*.mpp \
   -o tmp/patched.apk --unsigned -f app.apk
 ```
+
+Add `--validate` to the patch command during local verification to fail if a fingerprint matches more than one method.
 
 Then:
 

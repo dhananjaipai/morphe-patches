@@ -31,7 +31,7 @@ Morphe patch repository (Kotlin patches built with Gradle). A patch rewrites a t
 6. **Implement the smallest reliable patch.** Prefer stable strings, resource names, and framework calls over obfuscated class names. Parse structured formats; never hardcode offsets from one APK unless the format is snapshot-pinned and the patch fails loudly on mismatch.
 7. **Build, apply, and verify.** Compilation is not verification. Apply the built `.mpp` to a real APK, inspect the changed output, then test on a device when possible. Follow `.agents/skills/smali-patching/SKILL.md` or `.agents/skills/react-native-hermes/SKILL.md`.
 8. **Update docs for the version tested.** Record what was statically, packaging, or runtime verified. Do not claim runtime success without a device observation.
-9. **Keep compatibility metadata current.** Update `Constants.kt` for the target app and remove template/example patches once a real app patch exists.
+9. **Keep compatibility metadata current.** Update `Constants.kt` for the target app, set `AppTarget.minSdk` to the APK's declared `minSdkVersion` when present, and remove template/example patches once a real app patch exists.
 
 ## Documentation contract (`docs/`)
 
