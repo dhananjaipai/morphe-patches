@@ -11,9 +11,11 @@ Add this repository URL as a patch source in Morphe Manager, or apply the releas
 > **Note:** The PocketPal patch is not needed for Android APKs downloaded from [PocketPal's GitHub](https://github.com/a-ghorbani/pocketpal-ai) releases, which are already ungated. It was added only to learn and test the agentic patch-generation setup.
 
 <!-- PATCHES_START -->
-| Patch | Description | App | Version |
-|---|---|---|---|
-| **Unlock PocketPal Plus** | Unlocks PocketPal Plus premium features (hands-free voice mode and local API server). | `com.pocketpalai` | `1.25.1` |
+> **[v1.0.0-dev.1](https://github.com/dhananjaipai/morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**PocketPal**](PATCHES.md#pocketpal-compocketpalai) | 1 | `1.25.1` | [`com.pocketpalai`](https://play.google.com/store/apps/details?id=com.pocketpalai) |
 <!-- PATCHES_END -->
 
 
