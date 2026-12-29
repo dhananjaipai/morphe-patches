@@ -33,6 +33,13 @@ RUN wget -q https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.z
     && ln -s /opt/jadx/bin/jadx /usr/local/bin/jadx \
     && rm /tmp/jadx.zip
 
+# Install the just command runner.
+RUN wget -q https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-unknown-linux-musl.tar.gz -O /tmp/just.tar.gz \
+    && echo "c8f0c3c43a4ad4061857a491dce23427f2828f24cff2ebb6dd8d8024ba79a131  /tmp/just.tar.gz" | sha256sum --check --status \
+    && tar -xzf /tmp/just.tar.gz -C /usr/local/bin just \
+    && chmod +x /usr/local/bin/just \
+    && rm /tmp/just.tar.gz
+
 # Optional Node.js (useful if running semantic-release checks locally and for
 # fetching a matching Hermes compiler with `npm pack hermes-compiler@<version>`).
 RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \

@@ -11,7 +11,7 @@
   "mounts": [
     "source=morphe-gradle-cache,target=/home/vscode/.gradle,type=volume"
   ],
-  "postCreateCommand": "java -version && python3 --version && jq --version && jadx --version && gh --version && opencode --version",
+  "postCreateCommand": "java -version && python3 --version && jq --version && jadx --version && just --version && gh --version && opencode --version",
   "customizations": {
     "vscode": {
       "extensions": [
