@@ -96,4 +96,5 @@ Procedures live in `.agents/skills/<name>/SKILL.md`. Read the matching file if y
 - Keep secrets, tokens, APKs, and decompiled app trees out of git.
 - Patches must fail with a clear error if the target cannot be found or the expected structure does not match.
 - Keep patches version-scoped unless a version-independent fingerprint or parser is proven safe. Re-verify against each supported version when bumping.
+- Create a separate source file for each patch (for example `CallReelProUnlockPatch.kt`, `CallReelDisclaimerBypassPatch.kt`) with its own fingerprint(s) kept local to that file. Do not add a new patch to an existing patch file or share a single file for unrelated patches; each patch should remain independently selectable, reviewable, and revertible.
 - Do not commit, push, or release without explicit confirmation.

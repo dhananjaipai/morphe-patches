@@ -56,6 +56,7 @@ Use `bytecodePatch { ... execute { ... } }` for dex and `resourcePatch { ... exe
 - When selecting a target in an obfuscated class, fingerprint a stable sibling method, then use `mutableClassDefBy(method.definingClass)` and select by return/parameter types.
 - `removeInstructions(index, count)` shifts later indices; remove from the highest index down.
 - Patch bodies must fail with a clear `PatchException` naming the missing method/fingerprint/version. Never silently return and produce a no-op.
+- Keep one patch per source file. Give each patch its own `<App><Feature>Patch.kt` file and keep that patch's fingerprints private to that file; do not edit an existing patch file to add an unrelated patch. This keeps patches independently selectable, reviewable, and revertible.
 - Kotlin block comments nest. Do not put `/*` inside a `/** ... */` KDoc; use `//` or reword.
 - If a forced patch must tolerate a version without the feature, use `methodOrNull`; otherwise use `.method` so drift fails loudly.
 
