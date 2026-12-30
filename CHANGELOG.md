@@ -1,3 +1,9 @@
+## [1.0.0-dev.3](https://github.com/dhananjaipai/morphe-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-30)
+
+### ✨ New Features
+
+* **CallReel:** add disclaimer bypass and universal installer source patch ([798cfe0](https://github.com/dhananjaipai/morphe-patches/commit/798cfe03598a9fae61c44ad51f9a7c0bcfb15379))
+
 ## [1.0.0-dev.2](https://github.com/dhananjaipai/morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-29)
 
 ### ✨ New Features
