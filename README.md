@@ -17,7 +17,7 @@ You can also apply the released `patches-*.mpp` bundle with Morphe Desktop.
 > **Note:** The PocketPal patch is not needed for Android APKs downloaded from [PocketPal's GitHub](https://github.com/a-ghorbani/pocketpal-ai) releases, which are already ungated. It was added only to learn and test the agentic patch-generation setup.
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.3](https://github.com/dhananjaipai/morphe-patches/releases/tag/v1.0.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0](https://github.com/dhananjaipai/morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
